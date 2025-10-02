@@ -1,0 +1,10 @@
+.post2{
+     width: 900px !important;
+}
+
+@media (max-width: 767px) {
+ .post2 {
+  width: 480px !important;
+
+ }
+}

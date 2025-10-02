@@ -1,0 +1,31 @@
+/*
+Theme Name: Blogoralite
+Theme URI: https://example.com/blogoralite
+Author: Your Name
+Author URI: https://example.com
+Description: Blogoralite is a clean and lightweight blog theme designed for writers and magazines.
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: blogoralite
+Tested up to: 6.3
+Requires PHP: 7.4
+Tags: blog, custom-background, custom-header, custom-menu
+
+
+Copyright: (c) 2025 Md Muslim. All rights reserved.
+*/
+
+/*------------------------------------*\
+    #Screen Reader Text
+\*------------------------------------*/
+.screen-reader-text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
